@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Desert landscape</title>
+  <desc id="desc">A golden desert with rolling dunes and a bright sky.</desc>
+  <rect width="400" height="300" fill="#f7d98e"/>
+  <path d="M0 210 C60 160 90 150 150 180 C215 215 270 220 320 190 C360 170 390 168 400 170 V300 H0 Z" fill="#d8a64d"/>
+  <path d="M0 230 C70 190 120 180 170 210 C230 245 300 245 400 215 V300 H0 Z" fill="#b57d2c"/>
+  <circle cx="305" cy="90" r="38" fill="#fef2a6"/>
+</svg>

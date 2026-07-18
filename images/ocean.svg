@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ocean landscape</title>
+  <desc id="desc">A bright ocean scene with wave lines and a distant shoreline.</desc>
+  <rect width="400" height="300" fill="#9edcff"/>
+  <rect y="190" width="400" height="110" fill="#2f80c4"/>
+  <path d="M0 205 C50 190 110 190 180 210 C250 230 300 235 400 210" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M0 225 C70 210 140 210 220 230 C280 245 330 245 400 225" stroke="#d8f4ff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M70 120 L120 95 L170 120 L220 85 L275 120 L325 95" stroke="#1f5a6b" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>

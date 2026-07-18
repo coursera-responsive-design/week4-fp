@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Aurora landscape</title>
+  <desc id="desc">A peaceful mountain scene with green and purple aurora lights.</desc>
+  <rect width="400" height="300" fill="#07111f"/>
+  <rect y="200" width="400" height="100" fill="#1c3b4b"/>
+  <path d="M0 200 L90 120 L140 170 L220 90 L320 180 L400 140 V300 H0 Z" fill="#23435b"/>
+  <path d="M0 220 C80 170 120 165 180 195 C240 225 290 215 400 180" stroke="#7ce8a6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M30 250 C110 200 150 200 240 240 C300 265 340 260 400 230" stroke="#a07cff" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Meadow landscape</title>
+  <desc id="desc">A bright meadow with wildflowers and rolling hills.</desc>
+  <rect width="400" height="300" fill="#c8f0b8"/>
+  <path d="M0 220 C75 180 120 170 180 200 C240 230 320 235 400 205 V300 H0 Z" fill="#82c46b"/>
+  <path d="M90 220 L130 120 L170 220 Z" fill="#4d7a45"/>
+  <path d="M220 220 L255 140 L290 220 Z" fill="#527d47"/>
+  <circle cx="320" cy="90" r="28" fill="#f9f1c7"/>
+  <circle cx="110" cy="105" r="6" fill="#ff7f50"/>
+  <circle cx="155" cy="92" r="5" fill="#ffd166"/>
+  <circle cx="245" cy="104" r="6" fill="#ff7f50"/>
+</svg>

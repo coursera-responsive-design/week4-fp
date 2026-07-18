@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Canyon landscape</title>
+  <desc id="desc">A warm canyon scene with red cliffs and a winding trail.</desc>
+  <rect width="400" height="300" fill="#f4d1a8"/>
+  <rect y="180" width="400" height="120" fill="#8b6138"/>
+  <path d="M0 180 L70 120 L120 160 L155 100 L215 185 L280 115 L340 170 L400 140 V300 H0 Z" fill="#c96e3a"/>
+  <path d="M90 180 L135 150 L175 180 L225 125 L270 182 L330 155" stroke="#6d341c" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="310" cy="80" r="35" fill="#f6be4f"/>
+</svg>

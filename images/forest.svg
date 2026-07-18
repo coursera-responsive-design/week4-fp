@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Forest landscape</title>
+  <desc id="desc">A misty forest scene with tall evergreen trees.</desc>
+  <rect width="400" height="300" fill="#dff2d6"/>
+  <rect y="200" width="400" height="100" fill="#6f8f5d"/>
+  <path d="M80 220 L120 140 L160 220 Z" fill="#38664d"/>
+  <path d="M150 220 L195 110 L240 220 Z" fill="#2f593f"/>
+  <path d="M240 220 L285 150 L330 220 Z" fill="#326948"/>
+  <path d="M110 220 L145 180 L175 220 Z" fill="#4f875f"/>
+  <path d="M210 220 L245 180 L280 220 Z" fill="#4b8560"/>
+  <circle cx="320" cy="85" r="28" fill="#f7f0b2"/>
+</svg>
